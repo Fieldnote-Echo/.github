@@ -1,0 +1,5 @@
+# Default GitHub Sponsors button for @Fieldnote-Echo.
+# Lives in the account-wide `.github` repo, so the "Sponsor" button appears on
+# every public repo that doesn't define its own .github/FUNDING.yml — including
+# ordvec and ordvec-paper automatically once they go public.
+github: Fieldnote-Echo
